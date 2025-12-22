@@ -11,5 +11,7 @@ public class hello {
 
 		System.out.println("mul");
 		
+		System.out.println("div");
+		
 	}
 }
