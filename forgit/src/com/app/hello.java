@@ -6,5 +6,7 @@ public class hello {
 		
 		System.out.println("hello git");
 		System.out.println("second ");
+		
+		System.out.println("add");
 	}
 }
