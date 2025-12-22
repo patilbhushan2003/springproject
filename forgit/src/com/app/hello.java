@@ -8,5 +8,8 @@ public class hello {
 		System.out.println("second ");
 		
 		System.out.println("add");
+
+		System.out.println("mul");
+		
 	}
 }
