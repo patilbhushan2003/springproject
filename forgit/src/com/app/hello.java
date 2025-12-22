@@ -10,6 +10,8 @@ public class hello {
 		System.out.println("add");
 
 		System.out.println("mul");
+
+		System.out.println("div");
 		
 	}
 }
